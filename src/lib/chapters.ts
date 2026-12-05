@@ -3,8 +3,7 @@ export type Visual =
   | { kind: "video"; src: string; caption: string }
   | { kind: "percussion" }
   | { kind: "brass" }
-  | { kind: "conductor" }
-  | { kind: "tutti" };
+  | { kind: "conductor" };
 
 export type Chapter = {
   id: string;
@@ -147,22 +146,5 @@ export const CHAPTERS: Chapter[] = [
     ],
     instruments: ["Bacchetta", "Partitura", "Podio"],
     facts: ["Il direttore stringe la mano alla spalla a nome di tutta l'orchestra."],
-  },
-  {
-    id: "tutti",
-    number: 7,
-    title: "Tutti insieme",
-    kicker: "Tutti",
-    family: null,
-    accent: "--velvet",
-    visual: { kind: "tutti" },
-    narrationUrl: null,
-    script: [
-      "Ora che conosciamo tutte le famiglie, ascoltiamole insieme: in italiano si dice “tutti”.",
-      "Gli archi cantano, i legni colorano, gli ottoni risplendono e le percussioni danno energia. Il direttore unisce ogni voce e la spalla guida gli archi.",
-      "Grazie per aver visitato la Fenice dentro l'orchestra. Applausi!",
-    ],
-    instruments: ["Archi", "Legni", "Ottoni", "Percussioni"],
-    facts: ["La parola “tutti” è usata dai musicisti di tutto il mondo."],
   },
 ];
