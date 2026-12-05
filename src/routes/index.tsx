@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { CHAPTERS, SOUND_BED, type Chapter } from "@/lib/chapters";
-import { BrassScene, ConductorScene, PercussionScene, TuttiScene } from "@/components/fenice/Illustrations";
+import { BrassScene, ConductorScene, PercussionScene } from "@/components/fenice/Illustrations";
 import { Constellation } from "@/components/fenice/Constellation";
 
 export const Route = createFileRoute("/")({
@@ -276,8 +276,7 @@ function Visual({
   const paused = !playing;
   if (v.kind === "percussion") return <PercussionScene paused={paused} />;
   if (v.kind === "brass") return <BrassScene paused={paused} />;
-  if (v.kind === "conductor") return <ConductorScene paused={paused} />;
-  return <TuttiScene paused={paused} />;
+  return <ConductorScene paused={paused} />;
 }
 
 function Controls(p: {
