@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Chapter content (scripts, media, narration URLs) lives only in src/lib/chapters.ts; UI reads it. Why: narration tracks get attached by setting `narrationUrl` without touching components.
+- Illustrated scenes are inline SVG in src/components/fenice with CSS keyframes in styles.css. Why: no paid media generation.
