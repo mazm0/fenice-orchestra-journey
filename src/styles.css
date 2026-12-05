@@ -237,3 +237,14 @@ body { font-family: var(--font-sans); background-image: var(--gradient-hero); ba
 @media (prefers-reduced-motion: reduce) {
   *, .scene * { animation: none !important; transition: none !important; }
 }
+/* Nasconde il badge "Edit with Lovable" */
+#lovable-badge,
+[id*="lovable-badge"],
+[class*="lovable-badge"],
+a[href*="lovable.dev/projects"],
+a[href*="lovable.dev/?utm"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
