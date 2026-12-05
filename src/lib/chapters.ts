@@ -25,6 +25,7 @@ const OPENING =
 const STRINGS =
   "https://resource2.heygen.ai/videos/9949e882b21c4292b93f267c1072cdb9/9949e882b21c4292b93f267c1072cdb9/01a246d4-5b69-7b67-86e3-75c9e2397863.mp4";
 const WOODWINDS = OPENING;
+const CONDUCTOR = "/direttore.mp4";
 
 export const SOUND_BED = {
   src: "https://heygen-product.s3-accelerate.amazonaws.com/astral_generated_music/478751b5afe74ef8a5111e1ae0617ec4.wav?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3FLD4S3A47C3GMKY%2F20261205%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261205T153022Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=95c31bcc1026d3c82232efe505c4a8a96ffae132814b35769ac046a163f760be",
@@ -137,7 +138,11 @@ export const CHAPTERS: Chapter[] = [
     kicker: "Direttore",
     family: null,
     accent: "--gold",
-    visual: { kind: "conductor" },
+    visual: {
+      kind: "video",
+      src: CONDUCTOR,
+      caption: "Il direttore guida l'orchestra con la bacchetta sul podio",
+    },
     narrationUrl: null,
     script: [
       "Sul podio sale il direttore d'orchestra. Con la bacchetta e con le mani indica il tempo, gli attacchi, i crescendo e i silenzi.",
